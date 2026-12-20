@@ -2,7 +2,7 @@
 
 Hugo 静态站。定位：**内容枢纽**——每天一个「普通人出海 + AI」选题，blog 文章讲透，YouTube 视频走流程，X 帖子聊判断，三处互相引流。
 
-当前状态：**已上线 https://blog.bengousol.com**（2026-12-19 部署到 Cloudflare Pages 项目 laoji-blog，自定义域 Active、SSL 已启用，首页与 DSH Go 文章页验证可打开，首批 8 篇）。域名 blog.bengousol.com 为用户选定（bengousol.com 已在用户 Cloudflare 账号、活跃免费套餐）。每日 GitHub 监控任务已包含 blog 同步步骤（导入、构建、打包 zip）；部署无自动通道，靠用户 Chrome 直传 zip，Chrome 未连接时文章为“已构建待部署”状态，不得说成已上线。
+当前状态：**已上线 https://blog.bengousol.com**（2026-12-19 部署到 Cloudflare Pages 项目 laoji-blog，自定义域 Active、SSL 已启用，首页与 DSH Go 文章页验证可打开，首批 8 篇）。域名 blog.bengousol.com 为用户选定（bengousol.com 已在用户 Cloudflare 账号、活跃免费套餐）。每日 GitHub 监控任务已包含 blog 同步步骤（导入、构建、打包 zip）；2026-12-20 用户选定 Git 仓库自动部署：本地 git 已初始化（main 分支，首 commit），待用户 GitHub 建仓+Cloudflare Pages 连接 Git 后，push 即自动上线；连接完成前仍为手动 zip，文章不得说成已上线。注意：直传创建的 Pages 项目不能转 Git 集成，需新建 Git 连接的 Pages 项目再迁移自定义域。
 
 ## 目录
 
