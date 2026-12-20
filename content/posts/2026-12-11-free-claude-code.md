@@ -4,7 +4,8 @@ date: 2026-12-11
 tags: ["Claude Code", "免费额度", "AI 网关", "开源项目"]
 description: "独立开源项目 Free Claude Code 把 Claude Code 接到 DeepSeek、Kimi、NVIDIA NIM 等多家免费层。「13 亿 token」是多家额度聚合，不是单账号保证额度。已研究、未实测（2026-12-11 口径）。"
 youtube: "https://youtu.be/bGbG1tF_DmA"
-x: ""
+shorts: "https://youtube.com/shorts/x7hWkXo_W14"
+x: "https://x.com/laoji2024/status/2131698465147412944"
 draft: false
 ---
 

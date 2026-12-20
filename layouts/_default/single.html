@@ -10,6 +10,9 @@
   </div>
   <p class="meta">配套视频：<a href="{{ . }}" target="_blank" rel="noopener">在 YouTube「老纪AI实测」观看</a></p>
   {{ end }}
+  {{ with .Params.shorts }}
+  <p class="meta">配套 Shorts：<a href="{{ . }}" target="_blank" rel="noopener">一分钟版</a></p>
+  {{ end }}
   {{ with .Params.x }}
   <p class="meta">配套帖子：<a href="{{ . }}" target="_blank" rel="noopener">在 X @laoji2024 查看讨论</a></p>
   {{ end }}
@@ -23,6 +26,7 @@
       <li>X：<a href="https://x.com/laoji2024" target="_blank" rel="noopener">@laoji2024</a>（每日帖子与互动，只写自己跑过的，不喊单）</li>
       <li>YouTube：「老纪AI实测」（长视频实测 + Shorts，发布前人工审核）</li>
       {{ with .Params.youtube }}<li>本文配套视频：<a href="{{ . }}" target="_blank" rel="noopener">{{ . }}</a></li>{{ end }}
+      {{ with .Params.shorts }}<li>本文配套 Shorts：<a href="{{ . }}" target="_blank" rel="noopener">{{ . }}</a></li>{{ end }}
       {{ with .Params.x }}<li>本文配套 X 帖子：<a href="{{ . }}" target="_blank" rel="noopener">{{ . }}</a></li>{{ end }}
     </ul>
   </aside>

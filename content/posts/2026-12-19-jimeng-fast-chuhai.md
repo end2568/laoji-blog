@@ -3,7 +3,8 @@ title: "12镜动画0积分拍完？即梦 Fast 窗口实测：会员账、排队
 date: 2026-12-19
 tags: ["即梦", "AI视频", "Seedance", "AI动画", "免费额度"]
 description: "用即梦 Seedance 2.0 Fast VIP 0积分窗口拍完12镜60秒动画《出海小白阿哲》，逐镜核对预计0积分。但会员是自己买的，不是全程免费。本文拆会员账、实拍流程、自动上传失败和1并发排队坑。"
-youtube: "https://youtube.com/shorts/qxhsE-sh2kI"
+youtube: "https://youtu.be/anlh65dvcuo"
+shorts: "https://youtube.com/shorts/qxhsE-sh2kI"
 x: "https://x.com/laoji2024/status/2134300298533593172"
 draft: false
 ---
