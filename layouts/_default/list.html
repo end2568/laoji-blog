@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+{{ range .Pages }}
+<article class="post-card">
+  <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  <p class="meta">{{ .Date.Format "2006-01-02" }}</p>
+  <p>{{ .Description }}</p>
+</article>
+{{ end }}
+{{ end }}

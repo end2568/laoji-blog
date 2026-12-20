@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ .Site.Title }}｜普通人出海 + AI 实测{{ else }}{{ .Title }}｜{{ .Site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+<link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+<link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="{{ "index.xml" | relURL }}">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ .Site.Home.RelPermalink }}">老纪AI实测</a>
+    <nav>
+      <a href="{{ .Site.Home.RelPermalink }}">首页</a>
+      <a href="{{ "tags/" | relURL }}">标签</a>
+      <a href="{{ "about/" | relURL }}">关于</a>
+      <a href="{{ .Site.Params.xURL }}" target="_blank" rel="noopener">X @laoji2024</a>
+    </nav>
+  </div>
+  <p class="tagline wrap">普通人出海 + AI：只写自己跑过的，不喊单。未实测会明确标注。</p>
+</header>
+<main class="wrap">
+{{ block "main" . }}{{ end }}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>老纪AI实测 · X <a href="{{ .Site.Params.xURL }}" target="_blank" rel="noopener">@laoji2024</a> · YouTube「老纪AI实测」</p>
+    <p class="muted">文章为个人研究与实测记录，不构成投资或购买建议。数字均注明核对日期。</p>
+  </div>
+</footer>
+</body>
+</html>

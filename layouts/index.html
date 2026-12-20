@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1 class="page-title">最新文章</h1>
+{{ range where .Site.RegularPages "Section" "posts" }}
+<article class="post-card">
+  <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  <p class="meta">{{ .Date.Format "2006-01-02" }}{{ with .Params.tags }} · {{ range . }}<a class="tag" href="{{ printf "tags/%s/" (. | urlize) | relURL }}">{{ . }}</a> {{ end }}{{ end }}</p>
+  <p>{{ .Description }}</p>
+</article>
+{{ end }}
+{{ end }}

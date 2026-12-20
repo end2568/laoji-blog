@@ -1,0 +1,31 @@
+{{ define "main" }}
+<article class="post">
+  <h1>{{ .Title }}</h1>
+  {{ if eq .Section "posts" }}
+  <p class="meta">{{ .Date.Format "2006-01-02" }}{{ with .Params.tags }} · {{ range . }}<a class="tag" href="{{ printf "tags/%s/" (. | urlize) | relURL }}">{{ . }}</a> {{ end }}{{ end }}</p>
+  {{ with .Params.youtube }}
+  {{ $id := replaceRE `^.*(?:youtu\.be/|shorts/|watch\?v=)([A-Za-z0-9_-]{6,}).*$` "$1" . }}
+  <div class="video-embed">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}" title="YouTube 视频" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
+  <p class="meta">配套视频：<a href="{{ . }}" target="_blank" rel="noopener">在 YouTube「老纪AI实测」观看</a></p>
+  {{ end }}
+  {{ with .Params.x }}
+  <p class="meta">配套帖子：<a href="{{ . }}" target="_blank" rel="noopener">在 X @laoji2024 查看讨论</a></p>
+  {{ end }}
+  {{ end }}
+  {{ .Content }}
+  {{ if eq .Section "posts" }}
+  <aside class="follow-box">
+    <h2>关注老纪</h2>
+    <p>这个 blog 是内容枢纽：每天一个出海 + AI 选题，文章讲透，视频走流程，X 上聊判断。</p>
+    <ul>
+      <li>X：<a href="https://x.com/laoji2024" target="_blank" rel="noopener">@laoji2024</a>（每日帖子与互动，只写自己跑过的，不喊单）</li>
+      <li>YouTube：「老纪AI实测」（长视频实测 + Shorts，发布前人工审核）</li>
+      {{ with .Params.youtube }}<li>本文配套视频：<a href="{{ . }}" target="_blank" rel="noopener">{{ . }}</a></li>{{ end }}
+      {{ with .Params.x }}<li>本文配套 X 帖子：<a href="{{ . }}" target="_blank" rel="noopener">{{ . }}</a></li>{{ end }}
+    </ul>
+  </aside>
+  {{ end }}
+</article>
+{{ end }}

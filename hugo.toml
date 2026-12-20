@@ -1,0 +1,24 @@
+# 老纪AI实测 blog —— Hugo 静态站，部署目标 Cloudflare Pages
+# 域名已定（2026-12-19）：blog.bengousol.com重新构建
+baseURL = "https://blog.bengousol.com/"
+title = "老纪AI实测"
+languageCode = "zh-CN"
+defaultContentLanguage = "zh"
+hasCJKLanguage = true
+enableRobotsTXT = true
+
+[params]
+  description = "普通人出海 + AI：只写自己跑过的，不喊单。GitHub 热门项目研究、实测与避坑。"
+  author = "老纪"
+  xURL = "https://x.com/laoji2024"
+  youtubeName = "老纪AI实测"
+
+[taxonomies]
+  tag = "tags"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  style = "github"
+  noClasses = false
