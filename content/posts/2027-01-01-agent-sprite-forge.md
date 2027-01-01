@@ -1,6 +1,6 @@
 ---
 title: "一句话让AI做个能玩的小游戏：GitHub今日第一的agent-sprite-forge，我在Antigravity里实测9分46秒做出猫躲陨石"
-date: 2027-01-01
+date: 2027-01-01T10:00:00+08:00
 tags: ["开源项目", "AI游戏", "Antigravity", "实测"]
 description: "agent-sprite-forge是给Claude Code/Codex/Grok/Antigravity的Agent技能包，一句话生成2D游戏美术和可玩游戏，不用API key。16,222 Star今日+1,260，实测9分46秒做出可玩小游戏。"
 youtube: ""
