@@ -22,3 +22,5 @@ enableRobotsTXT = true
 [markup.highlight]
   style = "github"
   noClasses = false
+
+buildFuture = true
