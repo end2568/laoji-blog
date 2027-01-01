@@ -1,26 +1,90 @@
-# 老纪AI实测 blog —— Hugo 静态站，部署目标 Cloudflare Pages
-# 域名已定（2026-12-19）：blog.bengousol.com重新构建
 baseURL = "https://blog.bengousol.com/"
 title = "老纪AI实测"
+theme = "PaperMod"
 languageCode = "zh-CN"
 defaultContentLanguage = "zh"
 hasCJKLanguage = true
 enableRobotsTXT = true
+buildFuture = true
 
-[params]
-  description = "普通人出海 + AI：只写自己跑过的，不喊单。GitHub 热门项目研究、实测与避坑。"
-  author = "老纪"
-  xURL = "https://x.com/laoji2024"
-  youtubeName = "老纪AI实测"
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
 
 [taxonomies]
   tag = "tags"
+  category = "categories"
 
-[markup.goldmark.renderer]
-  unsafe = true
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    style = "github-dark"
+    noClasses = false
 
-[markup.highlight]
-  style = "github"
-  noClasses = false
+[params]
+  env = "production"
+  description = "普通人出海 + AI：只写自己跑过的，不喊单。GitHub 热门项目研究、实测与避坑。"
+  keywords = ["AI实测", "GitHub开源", "出海", "AI工具", "老纪"]
+  author = "老纪"
+  DateFormat = "2006-01-02"
+  defaultTheme = "dark"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowWordCount = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  ShowRssButtonInSectionTermList = true
 
-buildFuture = true
+  [params.homeInfoParams]
+    Title = "老纪AI实测 🚀"
+    Content = "普通人出海 + AI：只写自己跑过的，不喊单。GitHub 热门项目研究、实测与避坑。\n\n🐦 X [@laoji2024](https://x.com/laoji2024) · 📺 YouTube「老纪AI实测」"
+
+  [[params.socialIcons]]
+    name = "x"
+    url = "https://x.com/laoji2024"
+  [[params.socialIcons]]
+    name = "youtube"
+    url = "https://www.youtube.com/results?search_query=老纪AI实测"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "https://blog.bengousol.com/index.xml"
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/end2568"
+
+  [params.label]
+    text = "老纪AI实测"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = 20
+  [[menu.main]]
+    identifier = "archives"
+    name = "归档"
+    url = "/archives/"
+    weight = 30
+  [[menu.main]]
+    identifier = "search"
+    name = "搜索"
+    url = "/search/"
+    weight = 40
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 50

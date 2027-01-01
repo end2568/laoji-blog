@@ -1,0 +1,7 @@
+:root{--main-width:820px}
+.dark{--theme:#0d1117;--entry:#161b22;--primary:#e6edf3;--secondary:#9da7b3;--tertiary:#21262d;--content:#c9d1d9;--border:#30363d}
+.post-entry{border:1px solid var(--border);border-radius:12px;transition:.2s}
+.post-entry:hover{border-color:#2f81f7;transform:translateY(-2px)}
+.post-title{line-height:1.35}
+a{color:#2f81f7}
+.first-entry{min-height:auto;padding:28px;border:1px solid var(--border);border-radius:14px;background:linear-gradient(135deg,#161b22,#0d2137)}
